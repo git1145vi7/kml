@@ -18,15 +18,15 @@
         {
           "modelResource": "mtr:kmlr.bbmodel",
           "textureResource": "mtr:texturekml.png",
-          "modelPropertiesResource": "mtr:properties_eedc3325.json",
-          "positionDefinitionsResource": "mtr:definition_e80c192c.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_eedc3325.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_e80c192c.json",
           "flipTextureV": true
         },
         {
           "modelResource": "mtr:kmllcdstr.bbmodel",
           "textureResource": "mtr:texkmllcdst.png",
-          "modelPropertiesResource": "mtr:properties_6afac165.json",
-          "positionDefinitionsResource": "mtr:definition_88e617ca.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_6afac165.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_88e617ca.json",
           "flipTextureV": true
         }
       ],
@@ -34,8 +34,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_9af89471.json",
-          "positionDefinitionsResource": "mtr:definition_1e247e2.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_9af89471.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_1e247e2.json",
           "flipTextureV": true
         }
       ],
@@ -43,8 +43,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_b918de62.json",
-          "positionDefinitionsResource": "mtr:definition_bc2f354b.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_b918de62.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_bc2f354b.json",
           "flipTextureV": true
         }
       ],
@@ -79,15 +79,15 @@
         {
           "modelResource": "mtr:kmlr.bbmodel",
           "textureResource": "mtr:texturekml.png",
-          "modelPropertiesResource": "mtr:properties_12514aef.json",
-          "positionDefinitionsResource": "mtr:definition_4598e53e.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_12514aef.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_4598e53e.json",
           "flipTextureV": true
         },
         {
           "modelResource": "mtr:kmllcdstr.bbmodel",
           "textureResource": "mtr:texkmllcdst.png",
-          "modelPropertiesResource": "mtr:properties_8f946e72.json",
-          "positionDefinitionsResource": "mtr:definition_345ef7d6.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_8f946e72.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_345ef7d6.json",
           "flipTextureV": true
         }
       ],
@@ -95,8 +95,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_8d9de0b6.json",
-          "positionDefinitionsResource": "mtr:definition_d2d53fe9.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_8d9de0b6.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_d2d53fe9.json",
           "flipTextureV": true
         }
       ],
@@ -104,8 +104,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_652238d2.json",
-          "positionDefinitionsResource": "mtr:definition_379a7f00.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_652238d2.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_379a7f00.json",
           "flipTextureV": true
         }
       ],
@@ -140,15 +140,15 @@
         {
           "modelResource": "mtr:kmlr.bbmodel",
           "textureResource": "mtr:texturekml.png",
-          "modelPropertiesResource": "mtr:properties_ec94c7d4.json",
-          "positionDefinitionsResource": "mtr:definition_5e5c0d9f.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_ec94c7d4.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_5e5c0d9f.json",
           "flipTextureV": true
         },
         {
           "modelResource": "mtr:kmllcdstr.bbmodel",
           "textureResource": "mtr:texkmllcdst.png",
-          "modelPropertiesResource": "mtr:properties_b84a8af3.json",
-          "positionDefinitionsResource": "mtr:definition_f4ea4e71.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_b84a8af3.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_f4ea4e71.json",
           "flipTextureV": true
         }
       ],
@@ -156,8 +156,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_f094091e.json",
-          "positionDefinitionsResource": "mtr:definition_656b5e9c.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_f094091e.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_656b5e9c.json",
           "flipTextureV": true
         }
       ],
@@ -165,8 +165,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_15f3b70f.json",
-          "positionDefinitionsResource": "mtr:definition_ce64dc82.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_15f3b70f.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_ce64dc82.json",
           "flipTextureV": true
         }
       ],
@@ -201,15 +201,15 @@
         {
           "modelResource": "mtr:kmlr.bbmodel",
           "textureResource": "mtr:texturekml.png",
-          "modelPropertiesResource": "mtr:properties_58dc0c5f.json",
-          "positionDefinitionsResource": "mtr:definition_28485e13.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_58dc0c5f.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_28485e13.json",
           "flipTextureV": true
         },
         {
           "modelResource": "mtr:kmllcdstr.bbmodel",
           "textureResource": "mtr:texkmllcdst.png",
-          "modelPropertiesResource": "mtr:properties_a9cec438.json",
-          "positionDefinitionsResource": "mtr:definition_6e05d6a.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_a9cec438.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_6e05d6a.json",
           "flipTextureV": true
         }
       ],
@@ -217,8 +217,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_9bbd7f05.json",
-          "positionDefinitionsResource": "mtr:definition_269ffbe1.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_9bbd7f05.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_269ffbe1.json",
           "flipTextureV": true
         }
       ],
@@ -226,8 +226,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_c0369663.json",
-          "positionDefinitionsResource": "mtr:definition_a20454ca.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_c0369663.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_a20454ca.json",
           "flipTextureV": true
         }
       ],
@@ -262,15 +262,15 @@
         {
           "modelResource": "mtr:kmlr.bbmodel",
           "textureResource": "mtr:texturekml.png",
-          "modelPropertiesResource": "mtr:properties_1b06cf3f.json",
-          "positionDefinitionsResource": "mtr:definition_8889ade9.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_1b06cf3f.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_8889ade9.json",
           "flipTextureV": true
         },
         {
           "modelResource": "mtr:kmllcdstr.bbmodel",
           "textureResource": "mtr:texkmllcdst.png",
-          "modelPropertiesResource": "mtr:properties_982aea0a.json",
-          "positionDefinitionsResource": "mtr:definition_76e786ce.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_982aea0a.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_76e786ce.json",
           "flipTextureV": true
         }
       ],
@@ -278,8 +278,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_6c0cead.json",
-          "positionDefinitionsResource": "mtr:definition_bdd2bc68.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_6c0cead.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_bdd2bc68.json",
           "flipTextureV": true
         }
       ],
@@ -287,8 +287,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_db229658.json",
-          "positionDefinitionsResource": "mtr:definition_68113485.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_db229658.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_68113485.json",
           "flipTextureV": true
         }
       ],
@@ -323,15 +323,15 @@
         {
           "modelResource": "mtr:kmlr.bbmodel",
           "textureResource": "mtr:texturekml.png",
-          "modelPropertiesResource": "mtr:properties_152aba45.json",
-          "positionDefinitionsResource": "mtr:definition_7d29eb89.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_152aba45.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_7d29eb89.json",
           "flipTextureV": true
         },
         {
           "modelResource": "mtr:kmllcdstr.bbmodel",
           "textureResource": "mtr:texkmllcdst.png",
-          "modelPropertiesResource": "mtr:properties_5c951813.json",
-          "positionDefinitionsResource": "mtr:definition_395cefc5.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_5c951813.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_395cefc5.json",
           "flipTextureV": true
         }
       ],
@@ -339,8 +339,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_4bd0a993.json",
-          "positionDefinitionsResource": "mtr:definition_7163a85d.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_4bd0a993.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_7163a85d.json",
           "flipTextureV": true
         }
       ],
@@ -348,8 +348,8 @@
         {
           "modelResource": "mtr:kbogie.bbmodel",
           "textureResource": "mtr:kbogie.png",
-          "modelPropertiesResource": "mtr:properties_aeb5d2e0.json",
-          "positionDefinitionsResource": "mtr:definition_e33a5ef6.json",
+          "modelPropertiesResource": "mtr:custom_resources/properties_aeb5d2e0.json",
+          "positionDefinitionsResource": "mtr:custom_resources/definition_e33a5ef6.json",
           "flipTextureV": true
         }
       ],
