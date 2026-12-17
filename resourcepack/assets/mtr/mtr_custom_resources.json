@@ -1,1 +1,374 @@
-{"vehicles":[{"id":"kml1_1","name":"Kunming Metro Line 1 (1)","color":"FF0000","transportMode":"TRAIN","length":22.0,"width":2.8,"bogie1Position":-7.0,"bogie2Position":7.0,"couplingPadding1":0.36,"couplingPadding2":0.0,"description":"No.011451","wikipediaArticle":"Line_1_(Kunming_Metro)","tags":[],"models":[{"modelResource":"mtr:kmlr.bbmodel","textureResource":"mtr:texturekml.png","modelPropertiesResource":"mtr:properties_edf288.json","positionDefinitionsResource":"mtr:definition_f57fb193.json","flipTextureV":true},{"modelResource":"mtr:kmllcdstr.bbmodel","textureResource":"mtr:texkmllcdst.png","modelPropertiesResource":"mtr:properties_19ba133f.json","positionDefinitionsResource":"mtr:definition_fca9dcda.json","flipTextureV":true}],"bogie1Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_4eaab67d.json","positionDefinitionsResource":"mtr:definition_9c37fbf3.json","flipTextureV":true}],"bogie2Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_516546dc.json","positionDefinitionsResource":"mtr:definition_9952bc90.json","flipTextureV":true}],"hasGangway1":false,"hasGangway2":true,"hasBarrier1":false,"hasBarrier2":false,"legacyRiderOffset":0.0,"bveSoundBaseResource":"kml","legacySpeedSoundBaseResource":"","legacySpeedSoundCount":1,"legacyUseAccelerationSoundsWhenCoasting":false,"legacyConstantPlaybackSpeed":false,"legacyDoorSoundBaseResource":"","legacyDoorCloseSoundTime":0.0},{"id":"kml1_2","name":"Kunming Metro Line 1 (2)","color":"FF0000","transportMode":"TRAIN","length":22.0,"width":2.8,"bogie1Position":-7.0,"bogie2Position":7.0,"couplingPadding1":0.0,"couplingPadding2":0.0,"description":"No.011462","wikipediaArticle":"Line_1_(Kunming_Metro)","tags":[],"models":[{"modelResource":"mtr:kmlr.bbmodel","textureResource":"mtr:texturekml.png","modelPropertiesResource":"mtr:properties_fe8b33fd.json","positionDefinitionsResource":"mtr:definition_9d433c2b.json","flipTextureV":true},{"modelResource":"mtr:kmllcdstr.bbmodel","textureResource":"mtr:texkmllcdst.png","modelPropertiesResource":"mtr:properties_64bec868.json","positionDefinitionsResource":"mtr:definition_9f81d09.json","flipTextureV":true}],"bogie1Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_73bf29d5.json","positionDefinitionsResource":"mtr:definition_9c315b23.json","flipTextureV":true}],"bogie2Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_2568e01c.json","positionDefinitionsResource":"mtr:definition_87193bdb.json","flipTextureV":true}],"hasGangway1":true,"hasGangway2":true,"hasBarrier1":false,"hasBarrier2":false,"legacyRiderOffset":0.0,"bveSoundBaseResource":"kml","legacySpeedSoundBaseResource":"","legacySpeedSoundCount":1,"legacyUseAccelerationSoundsWhenCoasting":false,"legacyConstantPlaybackSpeed":false,"legacyDoorSoundBaseResource":"","legacyDoorCloseSoundTime":0.0},{"id":"kml1_3","name":"Kunming Metro Line 1 (3)","color":"FF0000","transportMode":"TRAIN","length":22.0,"width":2.8,"bogie1Position":-7.0,"bogie2Position":7.0,"couplingPadding1":0.0,"couplingPadding2":0.0,"description":"No.011473","wikipediaArticle":"Line_1_(Kunming_Metro)","tags":[],"models":[{"modelResource":"mtr:kmlr.bbmodel","textureResource":"mtr:texturekml.png","modelPropertiesResource":"mtr:properties_d14aafff.json","positionDefinitionsResource":"mtr:definition_6b21c5ee.json","flipTextureV":true},{"modelResource":"mtr:kmllcdstr.bbmodel","textureResource":"mtr:texkmllcdst.png","modelPropertiesResource":"mtr:properties_cfa6e8e4.json","positionDefinitionsResource":"mtr:definition_d1dac5ca.json","flipTextureV":true}],"bogie1Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_c96b3180.json","positionDefinitionsResource":"mtr:definition_960e51b7.json","flipTextureV":true}],"bogie2Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_94f71b24.json","positionDefinitionsResource":"mtr:definition_94feb73f.json","flipTextureV":true}],"hasGangway1":true,"hasGangway2":true,"hasBarrier1":false,"hasBarrier2":false,"legacyRiderOffset":0.0,"bveSoundBaseResource":"kml","legacySpeedSoundBaseResource":"","legacySpeedSoundCount":1,"legacyUseAccelerationSoundsWhenCoasting":false,"legacyConstantPlaybackSpeed":false,"legacyDoorSoundBaseResource":"","legacyDoorCloseSoundTime":0.0},{"id":"kml1_4","name":"Kunming Metro Line 1 (4)","color":"FF0000","transportMode":"TRAIN","length":22.0,"width":2.8,"bogie1Position":-7.0,"bogie2Position":7.0,"couplingPadding1":0.0,"couplingPadding2":0.0,"description":"No.011483","wikipediaArticle":"Line_1_(Kunming_Metro)","tags":[],"models":[{"modelResource":"mtr:kmlr.bbmodel","textureResource":"mtr:texturekml.png","modelPropertiesResource":"mtr:properties_df120c05.json","positionDefinitionsResource":"mtr:definition_1ff89ece.json","flipTextureV":true},{"modelResource":"mtr:kmllcdstr.bbmodel","textureResource":"mtr:texkmllcdst.png","modelPropertiesResource":"mtr:properties_9e2779b5.json","positionDefinitionsResource":"mtr:definition_f241d974.json","flipTextureV":true}],"bogie1Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_7fef57b.json","positionDefinitionsResource":"mtr:definition_ebc8a4b2.json","flipTextureV":true}],"bogie2Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_19b6df0.json","positionDefinitionsResource":"mtr:definition_a745a22b.json","flipTextureV":true}],"hasGangway1":true,"hasGangway2":true,"hasBarrier1":false,"hasBarrier2":false,"legacyRiderOffset":0.0,"bveSoundBaseResource":"kml","legacySpeedSoundBaseResource":"","legacySpeedSoundCount":1,"legacyUseAccelerationSoundsWhenCoasting":false,"legacyConstantPlaybackSpeed":false,"legacyDoorSoundBaseResource":"","legacyDoorCloseSoundTime":0.0},{"id":"kml1_5","name":"Kunming Metro Line 1 (5)","color":"FF0000","transportMode":"TRAIN","length":22.0,"width":2.8,"bogie1Position":-7.0,"bogie2Position":7.0,"couplingPadding1":0.0,"couplingPadding2":0.0,"description":"No.011492","wikipediaArticle":"Line_1_(Kunming_Metro)","tags":[],"models":[{"modelResource":"mtr:kmlr.bbmodel","textureResource":"mtr:texturekml.png","modelPropertiesResource":"mtr:properties_3a375797.json","positionDefinitionsResource":"mtr:definition_722ef059.json","flipTextureV":true},{"modelResource":"mtr:kmllcdstr.bbmodel","textureResource":"mtr:texkmllcdst.png","modelPropertiesResource":"mtr:properties_e10bf787.json","positionDefinitionsResource":"mtr:definition_813d2e68.json","flipTextureV":true}],"bogie1Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_d2596428.json","positionDefinitionsResource":"mtr:definition_6f36b986.json","flipTextureV":true}],"bogie2Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_c404f210.json","positionDefinitionsResource":"mtr:definition_4a28e200.json","flipTextureV":true}],"hasGangway1":true,"hasGangway2":true,"hasBarrier1":false,"hasBarrier2":false,"legacyRiderOffset":0.0,"bveSoundBaseResource":"kml","legacySpeedSoundBaseResource":"","legacySpeedSoundCount":1,"legacyUseAccelerationSoundsWhenCoasting":false,"legacyConstantPlaybackSpeed":false,"legacyDoorSoundBaseResource":"","legacyDoorCloseSoundTime":0.0},{"id":"kml1_6","name":"Kunming Metro Line 1 (6)","color":"FF0000","transportMode":"TRAIN","length":22.0,"width":2.8,"bogie1Position":-7.0,"bogie2Position":7.0,"couplingPadding1":0.0,"couplingPadding2":0.36,"description":"No.011501","wikipediaArticle":"Line_1_(Kunming_Metro)","tags":[],"models":[{"modelResource":"mtr:kmlr.bbmodel","textureResource":"mtr:texturekml.png","modelPropertiesResource":"mtr:properties_4513af18.json","positionDefinitionsResource":"mtr:definition_4885283c.json","flipTextureV":true},{"modelResource":"mtr:kmllcdstr.bbmodel","textureResource":"mtr:texkmllcdst.png","modelPropertiesResource":"mtr:properties_c0d49945.json","positionDefinitionsResource":"mtr:definition_116f4968.json","flipTextureV":true}],"bogie1Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_4d1f54df.json","positionDefinitionsResource":"mtr:definition_4e8f7ad7.json","flipTextureV":true}],"bogie2Models":[{"modelResource":"mtr:kbogie.bbmodel","textureResource":"mtr:kbogie.png","modelPropertiesResource":"mtr:properties_fb148f9e.json","positionDefinitionsResource":"mtr:definition_89c2d23e.json","flipTextureV":true}],"hasGangway1":true,"hasGangway2":false,"hasBarrier1":false,"hasBarrier2":false,"legacyRiderOffset":0.0,"bveSoundBaseResource":"kml","legacySpeedSoundBaseResource":"","legacySpeedSoundCount":1,"legacyUseAccelerationSoundsWhenCoasting":false,"legacyConstantPlaybackSpeed":false,"legacyDoorSoundBaseResource":"","legacyDoorCloseSoundTime":0.0}],"signs":[],"rails":[],"objects":[],"lifts":[]}
+{
+  "vehicles": [
+    {
+      "id": "kml1_1",
+      "name": "Kunming Metro Line 1 (1)",
+      "color": "FF0000",
+      "transportMode": "TRAIN",
+      "length": 22.0,
+      "width": 2.8,
+      "bogie1Position": -7.0,
+      "bogie2Position": 7.0,
+      "couplingPadding1": 0.36,
+      "couplingPadding2": 0.0,
+      "description": "No.011451",
+      "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "tags": [],
+      "models": [
+        {
+          "modelResource": "mtr:kmlr.bbmodel",
+          "textureResource": "mtr:texturekml.png",
+          "modelPropertiesResource": "mtr:properties_eedc3325.json",
+          "positionDefinitionsResource": "mtr:definition_e80c192c.json",
+          "flipTextureV": true
+        },
+        {
+          "modelResource": "mtr:kmllcdstr.bbmodel",
+          "textureResource": "mtr:texkmllcdst.png",
+          "modelPropertiesResource": "mtr:properties_6afac165.json",
+          "positionDefinitionsResource": "mtr:definition_88e617ca.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_9af89471.json",
+          "positionDefinitionsResource": "mtr:definition_1e247e2.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_b918de62.json",
+          "positionDefinitionsResource": "mtr:definition_bc2f354b.json",
+          "flipTextureV": true
+        }
+      ],
+      "hasGangway1": false,
+      "hasGangway2": true,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "legacyRiderOffset": 0.0,
+      "bveSoundBaseResource": "kml",
+      "legacySpeedSoundBaseResource": "",
+      "legacySpeedSoundCount": 1,
+      "legacyUseAccelerationSoundsWhenCoasting": false,
+      "legacyConstantPlaybackSpeed": false,
+      "legacyDoorSoundBaseResource": "",
+      "legacyDoorCloseSoundTime": 0.0
+    },
+    {
+      "id": "kml1_2",
+      "name": "Kunming Metro Line 1 (2)",
+      "color": "FF0000",
+      "transportMode": "TRAIN",
+      "length": 22.0,
+      "width": 2.8,
+      "bogie1Position": -7.0,
+      "bogie2Position": 7.0,
+      "couplingPadding1": 0.0,
+      "couplingPadding2": 0.0,
+      "description": "No.011462",
+      "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "tags": [],
+      "models": [
+        {
+          "modelResource": "mtr:kmlr.bbmodel",
+          "textureResource": "mtr:texturekml.png",
+          "modelPropertiesResource": "mtr:properties_12514aef.json",
+          "positionDefinitionsResource": "mtr:definition_4598e53e.json",
+          "flipTextureV": true
+        },
+        {
+          "modelResource": "mtr:kmllcdstr.bbmodel",
+          "textureResource": "mtr:texkmllcdst.png",
+          "modelPropertiesResource": "mtr:properties_8f946e72.json",
+          "positionDefinitionsResource": "mtr:definition_345ef7d6.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_8d9de0b6.json",
+          "positionDefinitionsResource": "mtr:definition_d2d53fe9.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_652238d2.json",
+          "positionDefinitionsResource": "mtr:definition_379a7f00.json",
+          "flipTextureV": true
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": true,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "legacyRiderOffset": 0.0,
+      "bveSoundBaseResource": "kml",
+      "legacySpeedSoundBaseResource": "",
+      "legacySpeedSoundCount": 1,
+      "legacyUseAccelerationSoundsWhenCoasting": false,
+      "legacyConstantPlaybackSpeed": false,
+      "legacyDoorSoundBaseResource": "",
+      "legacyDoorCloseSoundTime": 0.0
+    },
+    {
+      "id": "kml1_3",
+      "name": "Kunming Metro Line 1 (3)",
+      "color": "FF0000",
+      "transportMode": "TRAIN",
+      "length": 22.0,
+      "width": 2.8,
+      "bogie1Position": -7.0,
+      "bogie2Position": 7.0,
+      "couplingPadding1": 0.0,
+      "couplingPadding2": 0.0,
+      "description": "No.011473",
+      "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "tags": [],
+      "models": [
+        {
+          "modelResource": "mtr:kmlr.bbmodel",
+          "textureResource": "mtr:texturekml.png",
+          "modelPropertiesResource": "mtr:properties_ec94c7d4.json",
+          "positionDefinitionsResource": "mtr:definition_5e5c0d9f.json",
+          "flipTextureV": true
+        },
+        {
+          "modelResource": "mtr:kmllcdstr.bbmodel",
+          "textureResource": "mtr:texkmllcdst.png",
+          "modelPropertiesResource": "mtr:properties_b84a8af3.json",
+          "positionDefinitionsResource": "mtr:definition_f4ea4e71.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_f094091e.json",
+          "positionDefinitionsResource": "mtr:definition_656b5e9c.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_15f3b70f.json",
+          "positionDefinitionsResource": "mtr:definition_ce64dc82.json",
+          "flipTextureV": true
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": true,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "legacyRiderOffset": 0.0,
+      "bveSoundBaseResource": "kml",
+      "legacySpeedSoundBaseResource": "",
+      "legacySpeedSoundCount": 1,
+      "legacyUseAccelerationSoundsWhenCoasting": false,
+      "legacyConstantPlaybackSpeed": false,
+      "legacyDoorSoundBaseResource": "",
+      "legacyDoorCloseSoundTime": 0.0
+    },
+    {
+      "id": "kml1_4",
+      "name": "Kunming Metro Line 1 (4)",
+      "color": "FF0000",
+      "transportMode": "TRAIN",
+      "length": 22.0,
+      "width": 2.8,
+      "bogie1Position": -7.0,
+      "bogie2Position": 7.0,
+      "couplingPadding1": 0.0,
+      "couplingPadding2": 0.0,
+      "description": "No.011483",
+      "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "tags": [],
+      "models": [
+        {
+          "modelResource": "mtr:kmlr.bbmodel",
+          "textureResource": "mtr:texturekml.png",
+          "modelPropertiesResource": "mtr:properties_58dc0c5f.json",
+          "positionDefinitionsResource": "mtr:definition_28485e13.json",
+          "flipTextureV": true
+        },
+        {
+          "modelResource": "mtr:kmllcdstr.bbmodel",
+          "textureResource": "mtr:texkmllcdst.png",
+          "modelPropertiesResource": "mtr:properties_a9cec438.json",
+          "positionDefinitionsResource": "mtr:definition_6e05d6a.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_9bbd7f05.json",
+          "positionDefinitionsResource": "mtr:definition_269ffbe1.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_c0369663.json",
+          "positionDefinitionsResource": "mtr:definition_a20454ca.json",
+          "flipTextureV": true
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": true,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "legacyRiderOffset": 0.0,
+      "bveSoundBaseResource": "kml",
+      "legacySpeedSoundBaseResource": "",
+      "legacySpeedSoundCount": 1,
+      "legacyUseAccelerationSoundsWhenCoasting": false,
+      "legacyConstantPlaybackSpeed": false,
+      "legacyDoorSoundBaseResource": "",
+      "legacyDoorCloseSoundTime": 0.0
+    },
+    {
+      "id": "kml1_5",
+      "name": "Kunming Metro Line 1 (5)",
+      "color": "FF0000",
+      "transportMode": "TRAIN",
+      "length": 22.0,
+      "width": 2.8,
+      "bogie1Position": -7.0,
+      "bogie2Position": 7.0,
+      "couplingPadding1": 0.0,
+      "couplingPadding2": 0.0,
+      "description": "No.011492",
+      "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "tags": [],
+      "models": [
+        {
+          "modelResource": "mtr:kmlr.bbmodel",
+          "textureResource": "mtr:texturekml.png",
+          "modelPropertiesResource": "mtr:properties_1b06cf3f.json",
+          "positionDefinitionsResource": "mtr:definition_8889ade9.json",
+          "flipTextureV": true
+        },
+        {
+          "modelResource": "mtr:kmllcdstr.bbmodel",
+          "textureResource": "mtr:texkmllcdst.png",
+          "modelPropertiesResource": "mtr:properties_982aea0a.json",
+          "positionDefinitionsResource": "mtr:definition_76e786ce.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_6c0cead.json",
+          "positionDefinitionsResource": "mtr:definition_bdd2bc68.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_db229658.json",
+          "positionDefinitionsResource": "mtr:definition_68113485.json",
+          "flipTextureV": true
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": true,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "legacyRiderOffset": 0.0,
+      "bveSoundBaseResource": "kml",
+      "legacySpeedSoundBaseResource": "",
+      "legacySpeedSoundCount": 1,
+      "legacyUseAccelerationSoundsWhenCoasting": false,
+      "legacyConstantPlaybackSpeed": false,
+      "legacyDoorSoundBaseResource": "",
+      "legacyDoorCloseSoundTime": 0.0
+    },
+    {
+      "id": "kml1_6",
+      "name": "Kunming Metro Line 1 (6)",
+      "color": "FF0000",
+      "transportMode": "TRAIN",
+      "length": 22.0,
+      "width": 2.8,
+      "bogie1Position": -7.0,
+      "bogie2Position": 7.0,
+      "couplingPadding1": 0.0,
+      "couplingPadding2": 0.36,
+      "description": "No.011501",
+      "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "tags": [],
+      "models": [
+        {
+          "modelResource": "mtr:kmlr.bbmodel",
+          "textureResource": "mtr:texturekml.png",
+          "modelPropertiesResource": "mtr:properties_152aba45.json",
+          "positionDefinitionsResource": "mtr:definition_7d29eb89.json",
+          "flipTextureV": true
+        },
+        {
+          "modelResource": "mtr:kmllcdstr.bbmodel",
+          "textureResource": "mtr:texkmllcdst.png",
+          "modelPropertiesResource": "mtr:properties_5c951813.json",
+          "positionDefinitionsResource": "mtr:definition_395cefc5.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie1Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_4bd0a993.json",
+          "positionDefinitionsResource": "mtr:definition_7163a85d.json",
+          "flipTextureV": true
+        }
+      ],
+      "bogie2Models": [
+        {
+          "modelResource": "mtr:kbogie.bbmodel",
+          "textureResource": "mtr:kbogie.png",
+          "modelPropertiesResource": "mtr:properties_aeb5d2e0.json",
+          "positionDefinitionsResource": "mtr:definition_e33a5ef6.json",
+          "flipTextureV": true
+        }
+      ],
+      "hasGangway1": true,
+      "hasGangway2": false,
+      "hasBarrier1": false,
+      "hasBarrier2": false,
+      "legacyRiderOffset": 0.0,
+      "bveSoundBaseResource": "kml",
+      "legacySpeedSoundBaseResource": "",
+      "legacySpeedSoundCount": 1,
+      "legacyUseAccelerationSoundsWhenCoasting": false,
+      "legacyConstantPlaybackSpeed": false,
+      "legacyDoorSoundBaseResource": "",
+      "legacyDoorCloseSoundTime": 0.0
+    }
+  ],
+  "signs": [],
+  "rails": [],
+  "objects": [],
+  "lifts": []
+}
