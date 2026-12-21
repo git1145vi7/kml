@@ -13,6 +13,7 @@
       "couplingPadding2": 0.0,
       "description": "No.011451",
       "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "scriptId": "kscript",
       "tags": [],
       "models": [
         {
@@ -74,6 +75,7 @@
       "couplingPadding2": 0.0,
       "description": "No.011462",
       "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "scriptId": "kscript",
       "tags": [],
       "models": [
         {
@@ -135,6 +137,7 @@
       "couplingPadding2": 0.0,
       "description": "No.011473",
       "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "scriptId": "kscript",
       "tags": [],
       "models": [
         {
@@ -196,6 +199,7 @@
       "couplingPadding2": 0.0,
       "description": "No.011483",
       "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "scriptId": "kscript",
       "tags": [],
       "models": [
         {
@@ -257,6 +261,7 @@
       "couplingPadding2": 0.0,
       "description": "No.011492",
       "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "scriptId": "kscript",
       "tags": [],
       "models": [
         {
@@ -318,6 +323,7 @@
       "couplingPadding2": 0.36,
       "description": "No.011501",
       "wikipediaArticle": "Line_1_(Kunming_Metro)",
+      "scriptId": "kscript",
       "tags": [],
       "models": [
         {
@@ -365,6 +371,14 @@
       "legacyConstantPlaybackSpeed": false,
       "legacyDoorSoundBaseResource": "",
       "legacyDoorCloseSoundTime": 0.0
+    }
+  ],
+    "vehicleScripts": [
+    {
+      "id": "kscript",
+      "scriptLocations": [
+        "mtr:js/main.js"
+      ]
     }
   ],
   "signs": [],
