@@ -378,7 +378,8 @@
       "id": "kscript",
       "scriptLocations": [
         "mtr:js/main.js"
-      ]
+      ],
+      "dataFetchMode": "ALL"
     }
   ],
   "signs": [],
