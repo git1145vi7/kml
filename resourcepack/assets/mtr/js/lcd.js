@@ -7,6 +7,6 @@ function renderLCD(ctx, state, vehicle) {
 
   g.setColor(Color.BLACK);
   g.setFont(SANS.deriveFont(0, 20));
-  AlignText(g, getTimeStr(0), 1855, 25, 0, "center");
-  AlignText(g, getTimeStr(1), 1855, 55, 0, "center");
+  AlignText(g, state.cachedTime.dateString, 1855, 25, 0, "center");
+  AlignText(g, state.cachedTime.timeString, 1855, 55, 0, "center");
 }

@@ -21,7 +21,7 @@ function renderTV(ctx, state, vehicle) {
 
     g2.setColor(Color.WHITE);
     g2.setFont(SANS.deriveFont(0, timeTextSize));
-    AlignText(g2, getTimeStr(2), timeTextX, timeTextY, 0, "right");
+    AlignText(g2, state.cachedTime.tvTimeStr, timeTextX, timeTextY, 0, "right");
 
     g2.setColor(Color.BLACK);
 }
