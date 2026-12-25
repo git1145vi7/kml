@@ -277,27 +277,100 @@ function getRunningStatus(ctx, state, vehicle) {
 
   return false;
 }
-// 文字对齐
-function AlignText(g, text, x, y, wLimit, align) {
-  let wNow = g.getFontMetrics().stringWidth(text);
-  let transform0 = null;
 
-  if (wLimit > 0 && wNow > wLimit) {
-    transform0 = g.getTransform();
-    g.scale(wLimit / wNow, 1);
-    x /= wLimit / wNow;
+// 文字对齐
+function AlignText(g, text, x, y, wLimit, align, lineHeight) {
+  let fm = g.getFontMetrics();
+  let lines = [];
+
+  if (lineHeight > 0 && wLimit > 0) {
+    // 自动换行
+    let words = text.match(/\S+|\s+/g) || [];
+    let line = "";
+
+    for (let i = 0; i < words.length; i++) {
+      let word = words[i];
+
+      // 处理空格
+      if (/^\s+$/.test(word)) {
+        if (line !== "" && fm.stringWidth(line + word) <= wLimit) {
+          line += word;
+        }
+        continue;
+      }
+
+      // 当前单词可以放进本行
+      if (fm.stringWidth(line + word) <= wLimit) {
+        line += word;
+        continue;
+      }
+
+      // 当前行已有内容，先结束当前行
+      if (line !== "") {
+        lines.push(line.trimEnd());
+        line = "";
+      }
+
+      // 单词本身超过宽度限制时，逐字拆分
+      while (fm.stringWidth(word) > wLimit) {
+        let part = "";
+
+        for (let j = 0; j < word.length; j++) {
+          let test = part + word.charAt(j);
+
+          if (fm.stringWidth(test) > wLimit && part !== "") {
+            lines.push(part);
+            part = word.charAt(j);
+          } else {
+            part = test;
+          }
+        }
+
+        word = part;
+      }
+
+      line = word;
+    }
+
+    if (line !== "") lines.push(line.trimEnd());
+
+  } else {
+    // 不换行，保持原来的缩放逻辑
+    lines.push(text);
   }
 
-  let wNew = g.getFontMetrics().stringWidth(text);
-  let xNew = x;
+  let yStart = y;
 
-  if (align === "center") xNew = x - wNew / 2;
-  else if (align === "right") xNew = x - wNew;
+  if (lineHeight > 0 && lines.length > 1) {
+    yStart = y - (lines.length - 1) * lineHeight / 2;
+  }
 
-  g.drawString(text, xNew, y);
+  // 绘制文本
+  for (let i = 0; i < lines.length; i++) {
+    let currentText = lines[i];
+    let wNow = fm.stringWidth(currentText);
+    let transform0 = null;
+    let xNow = x;
 
-  if (transform0 != null) g.setTransform(transform0);
+    if (!(lineHeight > 0) && wLimit > 0 && wNow > wLimit) {
+      transform0 = g.getTransform();
+      let scale = wLimit / wNow;
+      g.scale(scale, 1);
+      xNow /= scale;
+    }
+
+    let wNew = g.getFontMetrics().stringWidth(currentText);
+    let xNew = xNow;
+
+    if (align === "center") xNew = xNow - wNew / 2;
+    else if (align === "right") xNew = xNow - wNew;
+
+    g.drawString(currentText, xNew, yStart + i * (lineHeight || 0));
+
+    if (transform0 != null) g.setTransform(transform0);
+  }
 }
+
 
 function buildFullbrightModel(textureId, renderType, onlySlot) {
   let builder = new RawMeshBuilder(4, renderType, textureId);
