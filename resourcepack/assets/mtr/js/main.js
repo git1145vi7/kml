@@ -77,6 +77,9 @@ function create(ctx, state, vehicle) {
     buildFullbrightModel(state.dh.texture.identifier, "INTERIOR", "lcd"),
   );
 
+  state.statusLimit = new RateLimit(0.5);
+  state.wasArrived = false;
+
   state.cachedTime = { lastMinute: -1 };
   state.routeInfo = {
     nextSt: [],
@@ -84,15 +87,22 @@ function create(ctx, state, vehicle) {
     lastNextIndex: -1,
     init: false,
   };
+  state.marqueeX = [950, 950];
 }
 
 function render(ctx, state, vehicle) {
-  let arrived = getRunningStatus(ctx, state, vehicle);
-  getTimeStr(state);
-  if (state.routeInfo.init === false || (!arrived && state.wasarrived)) {
+  getTimeStr(state);  
+
+  let lastStatus = state.wasArrived;
+  if (state.statusLimit.shouldUpdate()) {
+    state.wasArrived = getRunningStatus(ctx, state, vehicle);
+  }
+  let thisStatus = state.wasArrived;
+
+  if (state.routeInfo.init === false || (!thisStatus && lastStatus)) {
     getInfo(ctx, state, vehicle);
   }
-  state.wasarrived = arrived;
+
   renderLCD(ctx, state, vehicle);
   renderTV(ctx, state, vehicle);
 
@@ -212,7 +222,7 @@ function getRunningStatus(ctx, state, vehicle) {
 
     let stop = stops.get(stopIndex);
     let platform = stop.platform;
-    let currentPlatform = platform ? platform.getName() : "null";
+    // let currentPlatform = platform ? platform.getName() : "null";
 
     if (platform == null) return false;
 
@@ -276,6 +286,25 @@ function getRunningStatus(ctx, state, vehicle) {
   }
 
   return false;
+}
+
+// 滚动文字
+function marquee(state, g, Y, area, text, index) {
+  let speed = 48;
+  let textWidth = g.getFontMetrics().stringWidth(text);
+
+  state.marqueeX[index] -= speed * Timing.delta();
+
+  if (state.marqueeX[index] < -textWidth) {
+    state.marqueeX[index] = area[2] + 10;
+  }
+
+  let oldClip = g.getClip();
+  g.clipRect(area[0], area[1], area[2], area[3]);
+
+  g.drawString(text, state.marqueeX[index], Y);
+
+  g.setClip(oldClip);
 }
 
 // 文字对齐
