@@ -38,7 +38,7 @@ param(
 # =========================
 # USER CUSTOMIZABLE
 # =========================
-$packDescriptionBase = "仅支持mtr4+ 作者：Copilot_Q29waW（Bilibili)"
+$packDescriptionBase = "需要mtr4.4.0+及jcm2.2.0+ 作者：Copilot_Q29waW（Bilibili）"
 $extraMetadata = @{
     address = "https://github.com/git1145vi7/kml"
 }
