@@ -1,5 +1,3 @@
-const LCDIMG = Resources.readBufferedImage(Resources.id("mtr:texkmllcdst.png"));
-
 function renderLCD(ctx, state, vehicle) {
   let g = state.dh.graphicsFor("lcd");
 

@@ -4,6 +4,7 @@ include(Resources.id("mtr:js/tv.js"));
 importPackage(java.awt);
 importPackage(java.awt.image);
 
+const LCDIMG = Resources.readBufferedImage(Resources.id("mtr:texkmllcdst.png"));
 const SANS = Resources.getSystemFont("Noto Sans");
 
 let slotCfg = {
@@ -99,7 +100,9 @@ function render(ctx, state, vehicle) {
   }
   let thisStatus = state.wasArrived;
 
-  if (state.routeInfo.init === false || (!thisStatus && lastStatus)) {
+  if (state.routeInfo.init === false 
+    || (!thisStatus && lastStatus) 
+    || (thisStatus && !lastStatus)) {
     getInfo(ctx, state, vehicle);
   }
 
