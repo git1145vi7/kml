@@ -5,7 +5,8 @@ importPackage(java.awt);
 importPackage(java.awt.image);
 
 const LCDIMG = Resources.readBufferedImage(Resources.id("mtr:texkmllcdst.png"));
-const SANS = Resources.getSystemFont("Noto Sans");
+const NOTO = Resources.getSystemFont("Noto Sans CJK TC Medium");
+const ARIALBD = Resources.readFont(Resources.id("mtr:js/arialbd.ttf")    );
 
 let slotCfg = {
   version: 1,
@@ -85,6 +86,8 @@ function create(ctx, state, vehicle) {
   state.routeInfo = {
     nextSt: [],
     destination: [],
+    route: [],
+    routeColor: 0,
     lastNextIndex: -1,
     init: false,
   };
@@ -100,6 +103,7 @@ function render(ctx, state, vehicle) {
   }
   let thisStatus = state.wasArrived;
 
+  ctx.setDebugInfo("info", JSON.stringify(state.routeInfo));
   if (state.routeInfo.init === false 
     || (!thisStatus && lastStatus) 
     || (thisStatus && !lastStatus)) {
@@ -132,8 +136,13 @@ function dispose(ctx, state, vehicle) {
 
 // 获取站点信息
 function getInfo(ctx, state, vehicle) {
+  let extraData = vehicle.getMtrVehicle().vehicleExtraData;  
   let stops = vehicle.getThisRouteStops();
   let nextIndex = vehicle.getNextStopIndex(stops);
+
+  state.routeInfo.destination.length = 0;
+  state.routeInfo.nextSt.length = 0;
+  state.routeInfo.route.length = 0;
 
   let dataReady = false;
 
@@ -141,7 +150,6 @@ function getInfo(ctx, state, vehicle) {
     let destinationName = stops.get(stops.size() - 1).name;
 
     if (destinationName != null && String(destinationName) !== "") {
-      state.routeInfo.destination.length = 0;
 
       let desNameZh = TextUtil.getCjkParts(destinationName);
       let desNameEn = TextUtil.getNonCjkParts(destinationName);
@@ -162,8 +170,6 @@ function getInfo(ctx, state, vehicle) {
     let nextStName = stops.get(nextIndex).name;
 
     if (nextStName != null && String(nextStName) !== "") {
-      state.routeInfo.nextSt.length = 0;
-
       let nextNameZh = TextUtil.getCjkParts(nextStName);
       let nextNameEn = TextUtil.getNonCjkParts(nextStName);
 
@@ -179,8 +185,26 @@ function getInfo(ctx, state, vehicle) {
     }
   }
 
+  let routeName = extraData.getThisRouteName();
+  if (routeName != null && String(routeName) !== "" ) {
+    let routeNameZh = TextUtil.getCjkParts(routeName);
+    let routeNameEn = TextUtil.getNonCjkParts(routeName);
+
+    if (routeNameZh != null && String(routeNameZh) !== "") {
+      state.routeInfo.route.push(routeNameZh);
+    }
+    if (routeNameEn != null && String(routeNameEn) !== "" ) {
+      state.routeInfo.route.push(routeNameEn);
+    }
+  }
+
   if (dataReady) {
     state.routeInfo.lastNextIndex = nextIndex;
+    if (state.routeInfo.destination.length == 0
+      || state.routeInfo.nextSt.length == 0) {
+      state.routeInfo.noSignal = true;
+      }
+    state.routeInfo.routeColor = extraData.getThisRouteColor();
     state.routeInfo.init = true;
   }
 }
@@ -225,7 +249,6 @@ function getRunningStatus(ctx, state, vehicle) {
 
     let stop = stops.get(stopIndex);
     let platform = stop.platform;
-    // let currentPlatform = platform ? platform.getName() : "null";
 
     if (platform == null) return false;
 
