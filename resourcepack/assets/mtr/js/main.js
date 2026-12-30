@@ -90,6 +90,7 @@ function create(ctx, state, vehicle) {
     routeColor: 0,
     lastNextIndex: -1,
     init: false,
+    noSignal: false
   };
   state.marqueeX = [950, 950];
 }
@@ -107,7 +108,12 @@ function render(ctx, state, vehicle) {
   if (state.routeInfo.init === false 
     || (!thisStatus && lastStatus) 
     || (thisStatus && !lastStatus)) {
-    getInfo(ctx, state, vehicle);
+    getStationInfo(ctx, state, vehicle);
+  }
+
+  // testStops(ctx, vehicle);
+  if (thisStatus && !lastStatus) {
+    getRouteInfo(ctx, state, vehicle);
   }
 
   renderLCD(ctx, state, vehicle);
@@ -135,14 +141,12 @@ function dispose(ctx, state, vehicle) {
 }
 
 // 获取站点信息
-function getInfo(ctx, state, vehicle) {
-  let extraData = vehicle.getMtrVehicle().vehicleExtraData;  
+function getStationInfo(ctx, state, vehicle) {
   let stops = vehicle.getThisRouteStops();
   let nextIndex = vehicle.getNextStopIndex(stops);
 
   state.routeInfo.destination.length = 0;
   state.routeInfo.nextSt.length = 0;
-  state.routeInfo.route.length = 0;
 
   let dataReady = false;
 
@@ -150,7 +154,6 @@ function getInfo(ctx, state, vehicle) {
     let destinationName = stops.get(stops.size() - 1).name;
 
     if (destinationName != null && String(destinationName) !== "") {
-
       let desNameZh = TextUtil.getCjkParts(destinationName);
       let desNameEn = TextUtil.getNonCjkParts(destinationName);
 
@@ -185,28 +188,105 @@ function getInfo(ctx, state, vehicle) {
     }
   }
 
-  let routeName = extraData.getThisRouteName();
-  if (routeName != null && String(routeName) !== "" ) {
-    let routeNameZh = TextUtil.getCjkParts(routeName);
-    let routeNameEn = TextUtil.getNonCjkParts(routeName);
-
-    if (routeNameZh != null && String(routeNameZh) !== "") {
-      state.routeInfo.route.push(routeNameZh);
-    }
-    if (routeNameEn != null && String(routeNameEn) !== "" ) {
-      state.routeInfo.route.push(routeNameEn);
-    }
-  }
-
   if (dataReady) {
     state.routeInfo.lastNextIndex = nextIndex;
-    if (state.routeInfo.destination.length == 0
-      || state.routeInfo.nextSt.length == 0) {
-      state.routeInfo.noSignal = true;
-      }
-    state.routeInfo.routeColor = extraData.getThisRouteColor();
+
+    state.routeInfo.noSignal =
+      state.routeInfo.destination.length == 0 ||
+      state.routeInfo.nextSt.length == 0;
+
     state.routeInfo.init = true;
   }
+}
+
+// function testStops(ctx, vehicle) {
+//   let stops = vehicle.getStops();
+//   let nextIndex = vehicle.getNextStopIndex(vehicle.getThisRouteStops());
+  
+//   ctx.setDebugInfo("NextIndex", nextIndex);
+  
+//   if (nextIndex >= 0 && nextIndex < stops.size()) {
+//       let route = stops.get(nextIndex).route;
+  
+//       ctx.setDebugInfo("Next route name", route.name);
+//       ctx.setDebugInfo("Next route color", route.color);
+//   }
+  
+//   if (nextIndex + 1 >= 0 && nextIndex + 1 < stops.size()) {
+//       let route = stops.get(nextIndex + 1).route;
+  
+//       ctx.setDebugInfo("Following route name", route.name);
+//       ctx.setDebugInfo("Following route color", route.color);
+//   }
+//   let thisStops = vehicle.getThisRouteStops();
+  
+//   for (let i = 0; i < thisStops.size(); i++) {
+//       let stop = thisStops.get(i);
+  
+//       ctx.setDebugInfo("ThisStop " + i + " name", stop.name);
+//       ctx.setDebugInfo("ThisStop " + i + " route",
+//           stop.route != null ? stop.route.name : "null");
+//       ctx.setDebugInfo("ThisStop " + i + " color",
+//           stop.route != null ? stop.route.color : "null");
+//       ctx.setDebugInfo("ThisStop " + i + " switchover",
+//         stop.isRouteSwitchoverStop);
+
+//       let roundUp = stop.roundUpRoute;
+      
+//       ctx.setDebugInfo("Stop " + i + " roundUp name",
+//           roundUp != null ? roundUp.name : "null");
+      
+//       ctx.setDebugInfo("Stop " + i + " roundUp route",
+//           roundUp != null && roundUp.route != null
+//               ? roundUp.route.name : "null");
+      
+//       ctx.setDebugInfo("Stop " + i + " roundUp color",
+//           roundUp != null && roundUp.route != null
+//               ? roundUp.route.color : "null");
+//   }
+// }
+
+// 获取线路信息
+function getRouteInfo(ctx, state, vehicle) {
+    let stops = vehicle.getThisRouteStops();
+    let nextIndex = vehicle.getNextStopIndex(stops);
+
+    if (nextIndex < 0 || nextIndex >= stops.size()) {
+        return;
+    }
+
+    let stop = stops.get(nextIndex);
+    let route;
+
+    if (stop.isRouteSwitchoverStop) {
+        // 下一站是线路切换站，读取切换后的线路
+        route = stop.roundUpRoute != null
+            ? stop.roundUpRoute.route : null;
+    } else {
+        // 普通站点，读取当前线路
+        route = stop.route;
+    }
+
+    // 获取到有效线路后才更新，避免意外清空原有信息
+    if (route == null || route.name == null
+        || String(route.name) === "") {
+        return;
+    }
+
+    let routeNameZh = TextUtil.getCjkParts(route.name);
+    let routeNameEn = TextUtil.getNonCjkParts(route.name);
+
+    state.routeInfo.route.length = 0;
+
+    if (routeNameZh != null && String(routeNameZh) !== "") {
+        state.routeInfo.route.push(routeNameZh);
+    }
+
+    if (routeNameEn != null && String(routeNameEn) !== "") {
+        state.routeInfo.route.push(routeNameEn);
+    }
+
+    state.routeInfo.routeColor = route.color;
 }
 
 //获取时间

@@ -53,6 +53,7 @@ function renderTV(ctx, state, vehicle) {
   if (state.routeInfo.route.length > 0) {
     drawRouteIcon(g2, state.routeInfo.route, 172, 15);
   }
+  // drawRouteIcon(g2, state.routeInfo.destination, 172, 15)
 
   g2.setFont(NOTO.deriveFont(1, 16));
   marquee(state, g2, 521, [5, 497, 950, 558], MARQUEE0, 0);
@@ -109,8 +110,6 @@ function renderTV(ctx, state, vehicle) {
     }
   }
 }
-
-
 
 function drawRouteIcon(g, lineName, x, y) {
     const height = 35;
@@ -174,10 +173,8 @@ function drawRouteIcon(g, lineName, x, y) {
         return gv.getVisualBounds();
     }
 
-    function drawVisualCentered(text, font, centerX, baseline) {
+    function drawVisualCentered(text, font, bounds, centerX, baseline) {
         g.setFont(font);
-    
-        let bounds = getVisualBounds(text, font);
     
         let drawX = centerX
             - bounds.getX()
@@ -186,7 +183,6 @@ function drawRouteIcon(g, lineName, x, y) {
         g.drawString(text, drawX, baseline);
     }
     
-    // 判断数字线路
     // 判断数字线路
     let number = "";
     let isNumberLine = false;
@@ -226,15 +222,21 @@ function drawRouteIcon(g, lineName, x, y) {
             );
         }
     } else {
-        // 普通线路：优先识别中文和英文
-        let chinese = lineName.find(s => /[\u4e00-\u9fff]/.test(s));
-        let english = lineName.find(s => /[a-zA-Z]/.test(s));
-
-        if (chinese && english) {
-            text1 = chinese;
-            text2 = english;
+        // 普通线路：识别中文和英文
+        let chineseIndex = lineName.findIndex(
+            s => /[\u4e00-\u9fff]/.test(s)
+        );
+    
+        let englishIndex = lineName.findIndex(
+            (s, i) => /[a-zA-Z]/.test(s)
+                && i !== chineseIndex
+        );
+    
+        if (chineseIndex !== -1 && englishIndex !== -1) {
+            text1 = lineName[chineseIndex];
+            text2 = lineName[englishIndex];
         } else {
-            // 只有一种名称时只显示一行
+            // 没有两个独立的名称时，只显示一行
             text1 = lineName[0];
         }
     }
@@ -246,37 +248,17 @@ function drawRouteIcon(g, lineName, x, y) {
             : englishFont;
     }
 
-    // 计算两行文字的排版区域
-    // 第一行 : 第二行 = 2 : 1
-    function getRowWidths(first, second) {
-        let w1 = measure(first, getFont(first));
-        let w2 = measure(second, getFont(second));
-
-        // 第二行区域至少能容纳第二行文字
-        // 第一行区域是第二行的两倍
-        let baseWidth = Math.max(w2, w1 / 2);
-
-        return {
-            first: baseWidth * 2,
-            second: baseWidth
-        };
-    }
-
-    let width;
-    let numberMetrics = null;
-    let rows = null;
-
+    let numberWidth = 0;
+    let textWidth = 0;
+    
     if (isNumberLine) {
-        let numberWidth = measure(number, numberFont);
-        let textWidth = Math.max(
+        numberWidth = measure(number, numberFont);
+        textWidth = Math.max(
             measure(text1, getFont(text1)),
             text2 ? measure(text2, getFont(text2)) : 0
         );
-
         width = padding * 2 + numberWidth + gap + textWidth;
-
         numberMetrics = getMetrics(numberFont);
-
     } else {
         let w1 = measure(text1, getFont(text1));
         let w2 = text2 ? measure(text2, getFont(text2)) : 0;
@@ -284,15 +266,10 @@ function drawRouteIcon(g, lineName, x, y) {
         width = padding * 2 + Math.max(w1, w2);
     }
 
-    width = Math.ceil(width);
-
-    // 只绘制白色圆角边框
-    // g.setColor(Color.WHITE);
-    // g.drawRoundRect(x, y, width, height, 12, 12);
-
+  width = Math.ceil(width);
+  
     // 绘制数字线路
     if (isNumberLine) {
-        let numberWidth = measure(number, numberFont);
         let rightX = x + padding + numberWidth + gap;
     
         let numberBaseline;
@@ -303,8 +280,7 @@ function drawRouteIcon(g, lineName, x, y) {
         
             let m1 = getMetrics(font1);
             let m2 = getMetrics(font2);
-        
-            // 两行间距缩小 2 像素
+
             let lineTighten = 4;
         
             let totalHeight = m1.ascent + m1.descent
@@ -323,26 +299,22 @@ function drawRouteIcon(g, lineName, x, y) {
             let b1 = getVisualBounds(text1, font1);
             let b2 = getVisualBounds(text2, font2);
             
-            // 根据实际可见字形宽度确定共同中心
             let centerX = rightX + Math.max(
                 b1.getWidth(),
                 b2.getWidth()
             ) / 2;
             
-            drawVisualCentered(text1, font1, centerX, baseline1);
-            drawVisualCentered(text2, font2, centerX, baseline2);
-        
-            // 测量实际字符的可见底部
+            drawVisualCentered(text1, font1, b1, centerX, baseline1);
+            drawVisualCentered(text2, font2, b2, centerX, baseline2);
+            
+            // 不再重复计算 text2 的边界
             let numberBounds = getVisualBounds(number, numberFont);
-            let englishBounds = getVisualBounds(text2, font2);
-        
-            // 使左右两边实际文字的底部对齐
+            
             numberBaseline = baseline2
-                + englishBounds.getMaxY()
+                + b2.getMaxY()
                 - numberBounds.getMaxY();
         
         } else {
-            // 原来的单行处理保持不变
             let m = getMetrics(getFont(text1));
         
             let baseline = y + (
