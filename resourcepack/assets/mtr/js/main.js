@@ -104,14 +104,13 @@ function render(ctx, state, vehicle) {
   }
   let thisStatus = state.wasArrived;
 
-  ctx.setDebugInfo("info", JSON.stringify(state.routeInfo));
+  // ctx.setDebugInfo("info", JSON.stringify(state.routeInfo));
   if (state.routeInfo.init === false 
     || (!thisStatus && lastStatus) 
     || (thisStatus && !lastStatus)) {
     getStationInfo(ctx, state, vehicle);
   }
 
-  // testStops(ctx, vehicle);
   if (thisStatus && !lastStatus) {
     getRouteInfo(ctx, state, vehicle);
   }
@@ -198,53 +197,6 @@ function getStationInfo(ctx, state, vehicle) {
     state.routeInfo.init = true;
   }
 }
-
-// function testStops(ctx, vehicle) {
-//   let stops = vehicle.getStops();
-//   let nextIndex = vehicle.getNextStopIndex(vehicle.getThisRouteStops());
-  
-//   ctx.setDebugInfo("NextIndex", nextIndex);
-  
-//   if (nextIndex >= 0 && nextIndex < stops.size()) {
-//       let route = stops.get(nextIndex).route;
-  
-//       ctx.setDebugInfo("Next route name", route.name);
-//       ctx.setDebugInfo("Next route color", route.color);
-//   }
-  
-//   if (nextIndex + 1 >= 0 && nextIndex + 1 < stops.size()) {
-//       let route = stops.get(nextIndex + 1).route;
-  
-//       ctx.setDebugInfo("Following route name", route.name);
-//       ctx.setDebugInfo("Following route color", route.color);
-//   }
-//   let thisStops = vehicle.getThisRouteStops();
-  
-//   for (let i = 0; i < thisStops.size(); i++) {
-//       let stop = thisStops.get(i);
-  
-//       ctx.setDebugInfo("ThisStop " + i + " name", stop.name);
-//       ctx.setDebugInfo("ThisStop " + i + " route",
-//           stop.route != null ? stop.route.name : "null");
-//       ctx.setDebugInfo("ThisStop " + i + " color",
-//           stop.route != null ? stop.route.color : "null");
-//       ctx.setDebugInfo("ThisStop " + i + " switchover",
-//         stop.isRouteSwitchoverStop);
-
-//       let roundUp = stop.roundUpRoute;
-      
-//       ctx.setDebugInfo("Stop " + i + " roundUp name",
-//           roundUp != null ? roundUp.name : "null");
-      
-//       ctx.setDebugInfo("Stop " + i + " roundUp route",
-//           roundUp != null && roundUp.route != null
-//               ? roundUp.route.name : "null");
-      
-//       ctx.setDebugInfo("Stop " + i + " roundUp color",
-//           roundUp != null && roundUp.route != null
-//               ? roundUp.route.color : "null");
-//   }
-// }
 
 // 获取线路信息
 function getRouteInfo(ctx, state, vehicle) {

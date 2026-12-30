@@ -53,12 +53,13 @@ function renderTV(ctx, state, vehicle) {
   if (state.routeInfo.route.length > 0) {
     drawRouteIcon(g2, state.routeInfo.route, 172, 15);
   }
-  // drawRouteIcon(g2, state.routeInfo.destination, 172, 15)
 
   g2.setFont(NOTO.deriveFont(1, 16));
   marquee(state, g2, 521, [5, 497, 950, 558], MARQUEE0, 0);
   marquee(state, g2, 549, [5, 497, 950, 558], MARQUEE1, 1);
 
+  // gif 222, 66, 958, 497
+  
   if (state.routeInfo.noSignal) {
     g2.drawImage(LCDIMG, 2, 66, 958, 497, 5184, 2962, 6140, 3393, null)
   } else {
